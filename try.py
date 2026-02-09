@@ -1,0 +1,1 @@
+print("hello i am trying python code")
